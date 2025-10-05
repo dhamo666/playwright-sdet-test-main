@@ -1,0 +1,136 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - link:
+        - /url: admin.htm
+        - img [ref=e4] [cursor=pointer]
+      - link "ParaBank":
+        - /url: index.htm
+        - img "ParaBank" [ref=e5] [cursor=pointer]
+      - paragraph [ref=e6]: Experience the difference
+    - generic [ref=e7]:
+      - list [ref=e8]:
+        - listitem [ref=e9]: Solutions
+        - listitem [ref=e10]:
+          - link "About Us" [ref=e11] [cursor=pointer]:
+            - /url: about.htm
+        - listitem [ref=e12]:
+          - link "Services" [ref=e13] [cursor=pointer]:
+            - /url: services.htm
+        - listitem [ref=e14]:
+          - link "Products" [ref=e15] [cursor=pointer]:
+            - /url: http://www.parasoft.com/jsp/products.jsp
+        - listitem [ref=e16]:
+          - link "Locations" [ref=e17] [cursor=pointer]:
+            - /url: http://www.parasoft.com/jsp/pr/contacts.jsp
+        - listitem [ref=e18]:
+          - link "Admin Page" [ref=e19] [cursor=pointer]:
+            - /url: admin.htm
+      - list [ref=e20]:
+        - listitem [ref=e21]:
+          - link "home" [ref=e22] [cursor=pointer]:
+            - /url: index.htm
+        - listitem [ref=e23]:
+          - link "about" [ref=e24] [cursor=pointer]:
+            - /url: about.htm
+        - listitem [ref=e25]:
+          - link "contact" [ref=e26] [cursor=pointer]:
+            - /url: contact.htm
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - paragraph [ref=e29]:
+          - generic [ref=e30]: Welcome
+          - text: Dhamodaran Sureshbabu
+        - heading "Account Services" [level=2] [ref=e31]
+        - list [ref=e32]:
+          - listitem [ref=e33]:
+            - link "Open New Account" [ref=e34] [cursor=pointer]:
+              - /url: openaccount.htm
+          - listitem [ref=e35]:
+            - link "Accounts Overview" [ref=e36] [cursor=pointer]:
+              - /url: overview.htm
+          - listitem [ref=e37]:
+            - link "Transfer Funds" [ref=e38] [cursor=pointer]:
+              - /url: transfer.htm
+          - listitem [ref=e39]:
+            - link "Bill Pay" [ref=e40] [cursor=pointer]:
+              - /url: billpay.htm
+          - listitem [ref=e41]:
+            - link "Find Transactions" [ref=e42] [cursor=pointer]:
+              - /url: findtrans.htm
+          - listitem [ref=e43]:
+            - link "Update Contact Info" [ref=e44] [cursor=pointer]:
+              - /url: updateprofile.htm
+          - listitem [ref=e45]:
+            - link "Request Loan" [ref=e46] [cursor=pointer]:
+              - /url: requestloan.htm
+          - listitem [ref=e47]:
+            - link "Log Out" [ref=e48] [cursor=pointer]:
+              - /url: logout.htm
+      - generic [ref=e51]:
+        - heading "Accounts Overview" [level=1] [ref=e52]
+        - table [ref=e53]:
+          - rowgroup [ref=e54]:
+            - row "Account Balance* Available Amount" [ref=e55]:
+              - cell "Account" [ref=e56]
+              - cell "Balance*" [ref=e57]
+              - cell "Available Amount" [ref=e58]
+          - rowgroup [ref=e59]:
+            - row "20337 $515.50 $515.50" [ref=e60]:
+              - cell "20337" [ref=e61]:
+                - link "20337" [ref=e62] [cursor=pointer]:
+                  - /url: activity.htm?id=20337
+              - cell "$515.50" [ref=e63]
+              - cell "$515.50" [ref=e64]
+            - row "Total $515.50" [ref=e65]:
+              - cell "Total" [ref=e66]:
+                - generic [ref=e67]: Total
+              - cell "$515.50" [ref=e68]:
+                - generic [ref=e69]: $515.50
+              - cell [ref=e70]
+          - rowgroup [ref=e71]:
+            - row "*Balance includes deposits that may be subject to holds" [ref=e72]:
+              - cell "*Balance includes deposits that may be subject to holds" [ref=e73]
+  - generic [ref=e75]:
+    - list [ref=e76]:
+      - listitem [ref=e77]:
+        - link "Home" [ref=e78] [cursor=pointer]:
+          - /url: index.htm
+        - text: "|"
+      - listitem [ref=e79]:
+        - link "About Us" [ref=e80] [cursor=pointer]:
+          - /url: about.htm
+        - text: "|"
+      - listitem [ref=e81]:
+        - link "Services" [ref=e82] [cursor=pointer]:
+          - /url: services.htm
+        - text: "|"
+      - listitem [ref=e83]:
+        - link "Products" [ref=e84] [cursor=pointer]:
+          - /url: http://www.parasoft.com/jsp/products.jsp
+        - text: "|"
+      - listitem [ref=e85]:
+        - link "Locations" [ref=e86] [cursor=pointer]:
+          - /url: http://www.parasoft.com/jsp/pr/contacts.jsp
+        - text: "|"
+      - listitem [ref=e87]:
+        - link "Forum" [ref=e88] [cursor=pointer]:
+          - /url: http://forums.parasoft.com/
+        - text: "|"
+      - listitem [ref=e89]:
+        - link "Site Map" [ref=e90] [cursor=pointer]:
+          - /url: sitemap.htm
+        - text: "|"
+      - listitem [ref=e91]:
+        - link "Contact Us" [ref=e92] [cursor=pointer]:
+          - /url: contact.htm
+    - paragraph [ref=e93]: © Parasoft. All rights reserved.
+    - list [ref=e94]:
+      - listitem [ref=e95]: "Visit us at:"
+      - listitem [ref=e96]:
+        - link "www.parasoft.com" [ref=e97] [cursor=pointer]:
+          - /url: http://www.parasoft.com/
+```
